@@ -1,0 +1,1 @@
+{"description":"Volatility-scaled EMA trend basket on predicted.gg crypto perpetuals","engines":{"node":">=22"},"name":"steady-northstar","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}
